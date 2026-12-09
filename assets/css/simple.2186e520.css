@@ -122,3 +122,24 @@ a.s-f:hover b{color:var(--gold)}
 
 /* phone menu: keep the Tickets button visible (the old bottom tab bar is gone) */
 @media (max-width:600px){.nav .drawer .btn{display:inline-flex;width:100%;margin-bottom:var(--s3)}}
+/* poster hero (next event) */
+.s-hero--poster{align-items:center;min-height:auto;padding:calc(72px + var(--s6)) 0 var(--s7)}
+.s-hero--poster .s-hero__bg img{object-fit:cover;object-position:50% 30%;filter:blur(28px) saturate(1.2) brightness(.55);transform:scale(1.15)}
+.s-hero--poster .s-hero__bg::after{background:radial-gradient(ellipse at 75% 40%,rgba(216,169,67,.18),rgba(11,10,9,0) 55%),linear-gradient(90deg,rgba(11,10,9,.95) 0%,rgba(11,10,9,.75) 55%,rgba(11,10,9,.55) 100%),linear-gradient(0deg,var(--ink) 0%,rgba(11,10,9,0) 40%)}
+.s-hero__grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(260px,440px);gap:var(--s6);align-items:center}
+.s-tag{font:900 clamp(20px,2.4vw,32px)/1 var(--f-poster);font-stretch:62%;text-transform:uppercase;letter-spacing:.04em;margin:0 0 var(--s3);background:linear-gradient(180deg,var(--gold-hi) 0%,var(--gold) 55%,var(--gold-deep) 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+:lang(th) .s-tag{font-family:var(--f-thai);font-weight:800;font-stretch:100%}
+.s-hero--poster .s-vs span{background:linear-gradient(180deg,#fff 0%,var(--bone) 60%,var(--ash) 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.s-times{font:600 14px/1.4 var(--f-mono);letter-spacing:.12em;text-transform:uppercase;color:var(--gold-hi);margin:calc(var(--s3) * -1 + 6px) 0 var(--s4)}
+:lang(th) .s-times{font-family:var(--f-thai);letter-spacing:.02em;font-size:16px}
+.s-poster{display:block;border:1px solid var(--gold-deep);box-shadow:0 0 0 1px rgba(216,169,67,.25),0 30px 80px -20px rgba(0,0,0,.9),0 0 60px -10px rgba(216,169,67,.35);transform:rotate(1.2deg);transition:transform .3s}
+.s-poster:hover{transform:rotate(0) scale(1.01)}
+.s-poster img{display:block;width:100%;height:auto}
+@media (max-width:900px){
+  .s-hero__grid{grid-template-columns:1fr;gap:var(--s5)}
+  .s-poster{max-width:440px;width:100%;margin:0 auto;transform:none}
+}
+@media (max-width:640px){.s-when{flex-direction:column;gap:4px}.s-when span+span::before{display:none}}
+.tbc.s-evtbc{max-width:none}
+.s-evgrid{grid-template-columns:minmax(0,1fr) minmax(260px,380px)}
+@media (max-width:900px){.s-evgrid{grid-template-columns:1fr}}
