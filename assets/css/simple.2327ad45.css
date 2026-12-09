@@ -184,3 +184,8 @@ a.s-f:hover b{color:var(--gold)}
 @keyframes s-tick{to{transform:translateX(-50%)}}
 @media (prefers-reduced-motion:reduce){.s-tick__run{animation:none}}
 @media (max-width:640px){.s-tick__row{flex-direction:column;align-items:stretch;gap:6px;padding:0}.s-tick__lbl{padding:0 16px}}
+/* ticker: align both bands to one label column */
+@media (min-width:641px){
+  .s-tick{grid-template-columns:max-content minmax(0,1fr);column-gap:16px;padding-left:max(16px,calc((100vw - 1200px)/2))}
+  .s-tick__row{display:contents}
+}
