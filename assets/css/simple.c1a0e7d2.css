@@ -119,3 +119,6 @@ a.s-f:hover b{color:var(--gold)}
   .s-f img{width:48px;height:64px}
   .s-head{align-items:start;flex-direction:column}
 }
+
+/* phone menu: keep the Tickets button visible (the old bottom tab bar is gone) */
+@media (max-width:600px){.nav .drawer .btn{display:inline-flex;width:100%;margin-bottom:var(--s3)}}
