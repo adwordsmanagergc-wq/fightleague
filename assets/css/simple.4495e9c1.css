@@ -146,3 +146,15 @@ a.s-f:hover b{color:var(--gold)}
 .s-vs--title{display:block;font-size:clamp(50px,7.6vw,124px);line-height:.9}
 .s-vs--title span{display:block}
 :lang(th) .s-vs--title{font-family:var(--f-thai);font-weight:800;font-stretch:100%;font-size:clamp(44px,6.4vw,100px);line-height:1.1}
+/* hero: Grand Prix headline + pop badges */
+.s-hero--poster .s-vs--title .s-gold{background:linear-gradient(180deg,var(--gold-hi) 0%,var(--gold) 55%,var(--gold-deep) 100%);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 24px rgba(216,169,67,.35))}
+.s-pop{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin:var(--s4) 0 var(--s3)}
+.s-pop span{display:inline-block;font:900 clamp(17px,1.9vw,24px)/1 var(--f-poster);font-stretch:62%;text-transform:uppercase;letter-spacing:.03em;padding:12px 18px}
+.s-pop__a{background:var(--gold);color:var(--ink);transform:rotate(-1.5deg);box-shadow:0 10px 30px -10px rgba(216,169,67,.7)}
+.s-pop__a b{color:var(--ink)}
+.s-pop__b{background:var(--red);color:#fff;transform:rotate(1.2deg);box-shadow:0 0 0 2px rgba(255,255,255,.08),0 10px 30px -8px rgba(196,20,47,.8);animation:s-pulse 1.8s ease-in-out infinite}
+@keyframes s-pulse{0%,100%{transform:rotate(1.2deg) scale(1)}50%{transform:rotate(1.2deg) scale(1.05)}}
+@media (prefers-reduced-motion:reduce){.s-pop__b{animation:none}}
+:lang(th) .s-pop span{font-family:var(--f-thai);font-weight:800;font-stretch:100%}
+.s-hero--poster .s-tag{margin:var(--s2) 0 0;font-size:clamp(16px,1.7vw,22px)}
+.s-hero--poster .s-plus{margin-top:var(--s3);font-weight:600;color:var(--ash)}
