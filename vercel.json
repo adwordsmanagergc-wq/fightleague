@@ -1,0 +1,8 @@
+{
+  "redirects": [
+    { "source": "/fighters/negin-shahinfar", "destination": "/fighters/pumphanmuang/", "permanent": true },
+    { "source": "/fighters/negin-shahinfar/", "destination": "/fighters/pumphanmuang/", "permanent": true },
+    { "source": "/th/fighters/negin-shahinfar", "destination": "/th/fighters/pumphanmuang/", "permanent": true },
+    { "source": "/th/fighters/negin-shahinfar/", "destination": "/th/fighters/pumphanmuang/", "permanent": true }
+  ]
+}
