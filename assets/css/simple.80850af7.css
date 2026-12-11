@@ -225,3 +225,10 @@ a.s-f:hover b{color:var(--gold)}
   .fn-b{grid-column:3;grid-row:1 / span 2}
 }
 @media (max-width:640px){.fn-row{padding:10px 4px}.fn-n b{font-size:15px}.fn-n small{font-size:12px}.fn-d b{font-size:24px}}
+.mtp-major{display:inline-flex;flex-direction:column;gap:6px;margin-top:var(--s4);padding:14px 18px;border:1px solid var(--gold);background:linear-gradient(135deg,rgba(216,169,67,.25),rgba(11,10,9,.8));box-shadow:0 0 40px -14px rgba(216,169,67,.9);text-decoration:none;color:var(--bone);max-width:100%}
+.mtp-major .fn-flag{align-self:flex-start;font-size:14px}
+.mtp-major b{font:900 clamp(26px,3.2vw,40px)/1 var(--f-poster);font-stretch:62%;text-transform:uppercase;color:var(--gold-hi)}
+.mtp-major small{font:600 13px/1.4 var(--f-mono);letter-spacing:.06em;text-transform:uppercase;color:var(--bone)}
+.mtp-major:hover b{color:#fff}
+#fight-nights,#ifl-next{scroll-margin-top:90px}
+.phead .mtp-h1{font-size:clamp(46px,7.4vw,112px);line-height:.9}
