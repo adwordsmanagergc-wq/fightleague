@@ -189,3 +189,39 @@ a.s-f:hover b{color:var(--gold)}
   .s-tick{grid-template-columns:max-content minmax(0,1fr);column-gap:16px;padding-left:max(16px,calc((100vw - 1200px)/2))}
   .s-tick__row{display:contents}
 }
+/* fight nights list (watch-muay-thai-pattaya) */
+.fn-feature{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:var(--s4);padding:var(--s5);border:1px solid var(--gold);background:linear-gradient(135deg,rgba(216,169,67,.2),rgba(11,10,9,.85) 60%);box-shadow:0 0 50px -18px rgba(216,169,67,.9);margin-bottom:var(--s4)}
+.fn-feature__txt{max-width:640px}
+.fn-feature h3{font:900 clamp(32px,4.4vw,60px)/.95 var(--f-poster);font-stretch:62%;text-transform:uppercase;margin:10px 0;background:linear-gradient(180deg,var(--gold-hi),var(--gold) 55%,var(--gold-deep));-webkit-background-clip:text;background-clip:text;color:transparent}
+.fn-feature p{margin:0;color:var(--bone)}
+.fn-flag{display:inline-block;background:var(--red);color:#fff;font:900 16px/1 var(--f-poster);font-stretch:62%;text-transform:uppercase;letter-spacing:.04em;padding:8px 12px;transform:rotate(-1.5deg)}
+.fn-list{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.fn-row{display:grid;grid-template-columns:64px minmax(0,1fr) auto auto;align-items:center;gap:16px;padding:12px 8px;border-bottom:1px solid var(--line)}
+.fn-d{text-align:center;font:600 12px/1.1 var(--f-mono);letter-spacing:.1em;text-transform:uppercase;color:var(--ash)}
+.fn-d b{display:block;font:900 28px/1 var(--f-poster);font-stretch:62%;color:var(--bone)}
+.fn-d small{display:block;font-size:11px;margin-top:2px}
+.fn-n b{display:block;font-weight:700;color:var(--bone)}
+.fn-n em{font-style:normal;color:var(--gold);font-weight:600;font-size:.9em}
+.fn-n small{display:block;color:var(--ash);font-size:14px;margin-top:2px}
+.fn-t{font:600 13px/1.35 var(--f-mono);letter-spacing:.06em;color:var(--bone);text-align:right;white-space:nowrap}
+.fn-b{display:inline-block;padding:9px 14px;border:1px solid var(--line);color:var(--bone);text-decoration:none;font:700 13px/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;white-space:nowrap}
+.fn-b:hover{border-color:var(--bone)}
+.fn-b--gold{background:var(--gold);border-color:var(--gold);color:var(--ink)}
+.fn-row--ifl{background:linear-gradient(90deg,rgba(216,169,67,.25),rgba(216,169,67,.06));border:1px solid var(--gold);padding:18px 12px;margin:6px 0}
+.fn-row--ifl .fn-d b,.fn-row--ifl .fn-n b{color:var(--gold-hi)}
+.fn-row--ifl .fn-n b{font:900 clamp(22px,2.4vw,30px)/1 var(--f-poster);font-stretch:62%;text-transform:uppercase}
+.fn-note{color:var(--ash);font-size:14px;margin:var(--s3) 0 var(--s5)}
+.fn-h3{font:900 clamp(22px,2.4vw,30px)/1 var(--f-poster);font-stretch:62%;text-transform:uppercase;margin:0 0 var(--s3)}
+.fn-vendors{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px}
+.fn-vendors li{border:1px solid var(--line);padding:14px}
+.fn-vendors a{text-decoration:none;color:var(--bone)}
+.fn-vendors a b{display:block}
+.fn-vendors a span{display:block;font:600 12px/1.4 var(--f-mono);color:var(--gold);margin-top:2px}
+.fn-vendors small{display:block;color:var(--ash);font-size:13px;margin-top:6px}
+@media (max-width:640px){
+  .fn-feature{padding:var(--s4)}
+  .fn-row{grid-template-columns:52px minmax(0,1fr) auto;gap:10px}
+  .fn-t{grid-column:2;text-align:left;font-size:12px}
+  .fn-b{grid-column:3;grid-row:1 / span 2}
+}
+@media (max-width:640px){.fn-row{padding:10px 4px}.fn-n b{font-size:15px}.fn-n small{font-size:12px}.fn-d b{font-size:24px}}
