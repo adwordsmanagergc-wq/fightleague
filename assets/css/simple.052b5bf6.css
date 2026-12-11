@@ -232,3 +232,31 @@ a.s-f:hover b{color:var(--gold)}
 .mtp-major:hover b{color:#fff}
 #fight-nights,#ifl-next{scroll-margin-top:90px}
 .phead .mtp-h1{font-size:clamp(46px,7.4vw,112px);line-height:.9}
+/* hero: two posters that leap in front of each other */
+.s-swap{position:relative;width:100%;max-width:460px;aspect-ratio:1/1.13;margin:0 auto;perspective:1200px}
+.s-swap__c{position:absolute;left:0;top:6%;width:80%;max-width:none;margin:0;transform-origin:50% 80%;animation:s-swap 12s cubic-bezier(.45,.05,.2,1) infinite;will-change:transform}
+.s-swap__c--b{animation-delay:-6s}
+.s-swap:hover .s-swap__c{animation-play-state:paused}
+.s-swap .s-swap__c:hover{transform:none}
+@keyframes s-swap{
+  0%,37%{transform:translate(0,0) rotate(-2deg) scale(1);z-index:3;filter:brightness(1)}
+  39%{transform:translate(-3%,2%) rotate(-3deg) scale(.97);z-index:3;filter:brightness(1)}
+  45%{transform:translate(14%,-2%) rotate(3deg) scale(.9);z-index:1;filter:brightness(.6)}
+  50%,86%{transform:translate(22%,-6%) rotate(5deg) scale(.86);z-index:1;filter:brightness(.45)}
+  91%{transform:translate(52%,-18%) rotate(14deg) scale(.96);z-index:1;filter:brightness(.85)}
+  92%{transform:translate(52%,-18%) rotate(14deg) scale(.96);z-index:3;filter:brightness(.9)}
+  96.5%{transform:translate(-5%,3%) rotate(-5deg) scale(1.05);z-index:3;filter:brightness(1.1)}
+  100%{transform:translate(0,0) rotate(-2deg) scale(1);z-index:3;filter:brightness(1)}
+}
+@media (prefers-reduced-motion:reduce){
+  .s-swap__c{animation:none}
+  .s-swap__c--a{z-index:2;transform:rotate(-2deg)}
+  .s-swap__c--b{z-index:1;transform:translate(22%,-6%) rotate(5deg) scale(.86);filter:brightness(.5)}
+}
+@media (max-width:900px){.s-swap{max-width:380px}}
+/* announced 75kg quarter-finals */
+.s-new{display:inline-block;background:var(--red);color:#fff;padding:5px 8px;margin-right:8px;letter-spacing:.1em}
+.s-tba--named{border-style:solid;border-color:var(--gold-deep);background:linear-gradient(180deg,rgba(216,169,67,.12),var(--ink-2))}
+.s-tba--named b{flex-direction:column;gap:4px;font-size:clamp(26px,2.6vw,36px);line-height:1;color:var(--bone);text-transform:uppercase}
+.s-tba--named b i{color:var(--gold);font-size:15px}
+.phead>.phead__in{width:100%}
