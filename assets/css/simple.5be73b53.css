@@ -260,3 +260,21 @@ a.s-f:hover b{color:var(--gold)}
 .s-tba--named b{flex-direction:column;gap:4px;font-size:clamp(26px,2.6vw,36px);line-height:1;color:var(--bone);text-transform:uppercase}
 .s-tba--named b i{color:var(--gold);font-size:15px}
 .phead>.phead__in{width:100%}
+/* bout posters gallery + lightbox */
+.s-bp{list-style:none;margin:0;padding:0 0 12px;display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;scrollbar-width:thin}
+.s-bp li{flex:0 0 62%;max-width:260px;scroll-snap-align:start;display:flex;flex-direction:column;gap:6px}
+.s-bp a{display:block;border:1px solid var(--line);overflow:hidden;background:#000;transition:border-color .2s,transform .25s}
+.s-bp a:hover,.s-bp a:focus-visible{border-color:var(--gold);transform:translateY(-4px)}
+.s-bp img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover}
+.s-bp span{font-family:var(--f-mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--gold);margin-top:4px}
+.s-bp b{font-family:var(--f-poster);font-stretch:62%;font-size:22px;line-height:1.05;text-transform:uppercase;color:var(--bone)}
+.s-bp b i{font-style:normal;color:var(--gold);font-size:.75em}
+@media (min-width:900px){.s-bp{display:grid;grid-template-columns:repeat(4,1fr);overflow:visible}.s-bp li{max-width:none}}
+.s-lb{padding:0;border:0;background:transparent;max-width:min(92vw,560px);max-height:94vh;overflow:visible}
+.s-lb::backdrop{background:rgba(0,0,0,.88)}
+.s-lb img{display:block;width:100%;height:auto;max-height:90vh;object-fit:contain;border:1px solid var(--gold-deep)}
+.s-lb button{position:absolute;background:var(--ink);color:var(--gold);border:1px solid var(--gold);width:44px;height:44px;font-size:28px;line-height:1;cursor:pointer}
+.s-lb__x{top:-14px;right:-14px}
+.s-lb__p,.s-lb__n{top:50%;transform:translateY(-50%)}
+.s-lb__p{left:-22px}.s-lb__n{right:-22px}
+@media (max-width:640px){.s-lb__p{left:4px}.s-lb__n{right:4px}.s-lb__x{right:4px;top:4px}}
